@@ -21,6 +21,10 @@ For example, at the time of writing, https://crkk1.spaces.crankk.net/crankkos/bo
         "date": "2024-08-19"
     }
 
+So the full URL to the OS image to be downloaded, corresponding to the details above, is:
+
+    https://crkk1.spaces.crankk.net/crankkos/bobcat-g280/crankkos-bobcat-g280-1.1.0-beta.5.img.xz
+
 ## Automatic Firmware Updates
 
 By default, devices are configured to automatically look for the latest stable firmware version for their platform, once per day. If a different version (from the currently installed one) is detected, it will be downloaded and applied. This mechanism allows upgrades as well as downgrades.
