@@ -21,6 +21,26 @@ For example, at the time of writing, https://crkk1.spaces.crankk.net/crankkos/bo
         "date": "2024-08-19"
     }
 
-## Automatic Firmware Update
+## Automatic Firmware Updates
 
 By default, devices are configured to automatically look for the latest stable firmware version for their platform, once per day. If a different version (from the currently installed one) is detected, it will be downloaded and applied. This mechanism allows upgrades as well as downgrades.
+
+To disable (or enable back) automatic firmware updates on a device, use the following command:
+
+    fwupdate auto off  # or on
+
+To enable (or disable) beta (prereleases) channel, use the following command:
+
+    fwupdate prereleases on  # or off
+
+To display the current version, run:
+
+    fwupdate current
+
+To display the latest version (including download details), run:
+
+    fwupdate latest
+
+To install a specific firmware, assuming you know its URL, use the following command:
+
+    fwupdate install <url>
