@@ -2,13 +2,36 @@
 
 ### Board Layout
 
-![](images/bobcat-g280-layout.png)
+![](../images/bobcat-g280-layout.png)
 
-### Characteristics
+### Specifications
 
- - CPU: Rockchip PX30
- - Memory: 1GB
- - Flash: 64GB
+| Name               | Value         |
+|--------------------|---------------|
+| CPU                | Rockchip PX30 |
+| System Memory      | 1GB           |
+| Onboard eMMC Flash | 64GB          |
+| SD Card Slot       | yes           |
+| Wi-Fi              | yes           |
+| Bluetooth          | yes           |
+| LoRa Module        | SX1301        |
+
+### Peripherals
+
+| Name             | Value          |
+|------------------|----------------|
+| Platform         | bobcat-g280    |
+| ECC_I2C_BUS      | 1              |
+| ECC_ADDRESS      | 0x60           |
+| ECC_SLOT         | 1              |
+| LORA_RESET_GPIO  | 104            |
+| LORA_POWER_GPIO  | 103            |
+| LORA_SPI_DEV     | /dev/spidev1.0 |
+| PAIR_BUTTON_GPIO | 10             |
+| HAS_RGB_LED      | true           |
+| RGB_LED_R_GPIO   | 44             |
+| RGB_LED_G_GPIO   | 45             |
+| RGB_LED_B_GPIO   | 47             |
 
 ### Supported Features
 
@@ -22,6 +45,7 @@
 | LoRa                 |    yes    |         |
 | ECC                  |    yes    |         |
 | LEDs                 |    yes    |         |
+| Pairing Button       |    yes    |         |
 
 ### Flashing
 
