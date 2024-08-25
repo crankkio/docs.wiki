@@ -1,10 +1,10 @@
 # Bobcat G280
 
-### Board Layout
+## Board Layout
 
 ![](images/bobcat-g280-layout.png)
 
-### Specifications
+## Specifications
 
 | Name               | Value         |
 |--------------------|---------------|
@@ -16,7 +16,7 @@
 | Bluetooth          | yes           |
 | LoRa Module        | SX1301        |
 
-### Peripherals
+## Peripherals
 
 | Name             | Value          |
 |------------------|----------------|
@@ -33,7 +33,7 @@
 | RGB_LED_G_GPIO   | 45             |
 | RGB_LED_B_GPIO   | 47             |
 
-### Supported Features
+## Supported Features
 
 | Feature              | Supported | Remarks |
 |----------------------|:---------:|---------|
@@ -47,5 +47,5 @@
 | LEDs                 |    yes    |         |
 | Pairing Button       |    yes    |         |
 
-### Flashing
+## Flashing
 
