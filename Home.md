@@ -1,1 +1,1 @@
-Select a topic from the sidebar on the right -> 
+Select a topic from the sidebar on the right to begin.
