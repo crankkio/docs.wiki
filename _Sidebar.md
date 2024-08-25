@@ -5,6 +5,9 @@
 #### [[Supported Devices]]
 
  * [[Bobcat G280]]
+ * [[Bobcat G285]]
+ * [[Bobcat G290]]
+ * [[Bobcat G295]]
 
 #### Flashing
 
