@@ -55,4 +55,4 @@ This device will boot CrankkOS from an SD card without any kind of tweaks or adj
 
     toemmc /dev/mmbclk2
 
-If you encounter issues booting CrankkOS from the SD card or for whatever other reason you want to manually flash your eMMC, see [[Flashing Rockchip Devices]].
+If you encounter issues booting CrankkOS from the SD card or for whatever other reason you want to manually flash your eMMC, see [[Flashing Rockchip Devices]]. You will need the [`px30_loader_v1.14.120.bin`](files/px30_loader_v1.14.120.bin) bootloader file.
