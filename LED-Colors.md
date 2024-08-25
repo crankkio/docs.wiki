@@ -1,4 +1,4 @@
-For devices that support RGB LEDs, following is a list of states and meanings of the LED colors:
+# For devices that support RGB LEDs, following is a list of states and meanings of the LED colors
 
 |  Color  |  Pattern | Meaning                                        |
 |:-------:|:--------:|------------------------------------------------|
