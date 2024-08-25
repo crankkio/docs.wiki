@@ -2,7 +2,7 @@
 
 ### Board Layout
 
-![](../images/bobcat-g280-layout.png)
+![](images/bobcat-g280-layout.png)
 
 ### Specifications
 
