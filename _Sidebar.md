@@ -4,10 +4,14 @@
 
 #### [[Supported Devices]]
 
+ * [[Bobcat G280]]
+
+#### Flashing
+
+ * [[Flashing Rockchip Devices]]
+ * [[General Flashing Troubleshooting]]
+ * [[Boot Fixers]]
+
 #### [[LED Colors]]
-
-#### [[Boot Fixers]]
-
-#### [[General Flashing Troubleshooting]]
 
 #### [[Glossary]]
