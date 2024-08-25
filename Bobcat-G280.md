@@ -32,6 +32,8 @@
 | RGB_LED_R_GPIO   | 44             |
 | RGB_LED_G_GPIO   | 45             |
 | RGB_LED_B_GPIO   | 47             |
+| EMMC_DEV         | /dev/mmcblk2   |
+| SDCARD_DEV       | /dev/mmcblk0   |
 
 ## Supported Features
 
