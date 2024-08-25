@@ -6,6 +6,6 @@
 
 #### [[Supported Devices]]
 
-#### [[Bootloader Fixers]]
+#### [[Boot Fixers]]
 
 #### [[Glossary]]
