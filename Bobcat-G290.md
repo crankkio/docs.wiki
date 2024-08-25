@@ -1,0 +1,58 @@
+# Bobcat G290
+
+## Board Layout
+
+![](images/bobcat-g290-layout.png)
+
+## Specifications
+
+| Name               | Value           |
+|--------------------|-----------------|
+| CPU                | Rockchip RK3566 |
+| System Memory      | 2GB             |
+| Onboard eMMC Flash | 64GB            |
+| SD Card Slot       | yes             |
+| Wi-Fi              | yes             |
+| Bluetooth          | yes             |
+| LoRa Module        | SX1301          |
+| LEDs               | RGB GPIO        |
+| Pair Button        | GPIO            |
+
+## Peripherals
+
+| Name             | Value          |
+|------------------|----------------|
+| Platform         | bobcat-g290    |
+| ECC_I2C_BUS      | 5              |
+| ECC_ADDRESS      | 0x60           |
+| ECC_SLOT         | 1              |
+| LORA_RESET_GPIO  | 149            |
+| LORA_POWER_GPIO  | 125            |
+| LORA_SPI_DEV     | /dev/spidev5.0 |
+| PAIR_BUTTON_GPIO | 6              |
+| HAS_RGB_LED      | true           |
+| RGB_LED_R_GPIO   | 130            |
+| RGB_LED_G_GPIO   | 129            |
+| RGB_LED_B_GPIO   | 128            |
+| EMMC_DEV         | /dev/mmcblk0   |
+| SDCARD_DEV       | /dev/mmcblk1   |
+
+## Supported Features
+
+| Feature              | Supported | Remarks                                                                |
+|----------------------|-----------|------------------------------------------------------------------------|
+| Running from eMMC    | yes       |                                                                        |
+| Running from SD card | yes       | needs boot fixer                                                       |
+| Ethernet             | yes       |                                                                        |
+| Wi-Fi                | yes       | there's a known issue of Wi-Fi device not being detected in some cases |
+| Bluetooth            | yes       |                                                                        |
+| LoRa                 | yes       |                                                                        |
+| ECC                  | yes       |                                                                        |
+| LEDs                 | yes       |                                                                        |
+| Pairing Button       | yes       |                                                                        |
+
+## Installing CrankkOS
+
+This device will boot CrankkOS from an SD card only after appling a boot fix. See [[Boot Fixers]] for details, choosing the `bootfixer-bobcat-g290-vXXXX.img.zip` files. Try the two available "a" and "b" variants, one of them should work for you.
+
+If you encounter issues booting CrankkOS from the SD card or for whatever other reason you want to manually flash your eMMC, see [[Flashing Rockchip Devices]]. You will need the [`rk356x_spl_loader_ddr1056_v1.10.111.bin`](files/rk356x_spl_loader_ddr1056_v1.10.111.bin) bootloader file.
