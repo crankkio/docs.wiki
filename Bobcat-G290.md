@@ -53,6 +53,6 @@
 
 ## Installing CrankkOS
 
-This device will boot CrankkOS from an SD card only after appling a boot fix. See [[Boot Fixers]] for details, choosing the `bootfixer-bobcat-g290-vXXXX.img.zip` files. Try the two available "a" and "b" variants, one of them should work for you.
+This device will boot CrankkOS from an SD card only after appling a boot fix. See [[Boot Fixers]] for details, choosing the `bootfixer-bobcat-g29x-vXXXX.img.zip` files. Try the two available "a" and "b" variants, one of them should work for you.
 
 If you encounter issues booting CrankkOS from the SD card or for whatever other reason you want to manually flash your eMMC, see [[Flashing Rockchip Devices]]. You will need the [`rk356x_spl_loader_ddr1056_v1.10.111.bin`](files/rk356x_spl_loader_ddr1056_v1.10.111.bin) bootloader file.
