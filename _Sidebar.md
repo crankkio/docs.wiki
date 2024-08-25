@@ -2,10 +2,12 @@
 
 #### [[CrankkOS Firmware]]
 
-#### [[LED Colors]]
-
 #### [[Supported Devices]]
 
+#### [[LED Colors]]
+
 #### [[Boot Fixers]]
+
+#### [[General Flashing Troubleshooting]]
 
 #### [[Glossary]]
