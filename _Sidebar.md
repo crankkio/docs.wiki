@@ -6,12 +6,12 @@
 
  * [[Bobcat G280]]
 
-#### [[LED Colors]]
-
 #### Flashing
 
  * [[Flashing Rockchip Devices]]
  * [[General Flashing Troubleshooting]]
  * [[Boot Fixers]]
+
+#### [[LED Colors]]
 
 #### [[Glossary]]
