@@ -15,6 +15,8 @@
 | Wi-Fi              | yes           |
 | Bluetooth          | yes           |
 | LoRa Module        | SX1301        |
+| LEDs               | RGB GPIO      |
+| Pair Button        | GPIO          |
 
 ## Peripherals
 
