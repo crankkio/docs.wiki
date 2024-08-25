@@ -24,6 +24,10 @@ Unfortunately each manufacturer and device model comes with its own specific OS 
 
 ## Download Links
 
+You can inspect the list of all fixers with available variants (latest versions) here: https://crkk1.spaces.crankk.net/boot-fixers/latest.txt.
+
+To download your file, build the URL by replacing `latest.txt` with your desired file from the list.
+
 ## Notes & Troubleshooting
 
 **Warning**: If a boot fixer succeeds, it will prevent the original OS from booting. There's no (easy) way to go back.
