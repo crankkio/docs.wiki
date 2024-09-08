@@ -8,6 +8,7 @@
  * [[Bobcat G285]]
  * [[Bobcat G290]]
  * [[Bobcat G295]]
+ * [[Linxdot LD-1001]]
 
 #### Flashing
 
