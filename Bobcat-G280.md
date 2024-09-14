@@ -53,6 +53,9 @@
 
 ## Installing CrankkOS
 
+ - Latest stable: https://crkk1.spaces.crankk.net/crankkos/bobcat-g280/latest_stable_info.json
+ - Latest beta: https://crkk1.spaces.crankk.net/crankkos/bobcat-g280/latest_beta_info.json
+
 This device will boot CrankkOS from an SD card without any kind of tweaks or adjustments. Feel free to run it off the SD card or transfer it to eMMC using the following command:
 
     toemmc /dev/mmcblk2
