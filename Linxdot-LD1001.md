@@ -1,4 +1,4 @@
-# Bobcat G295
+# Linxdot LD1001
 
 ## Specifications
 
