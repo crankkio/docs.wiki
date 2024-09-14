@@ -48,7 +48,10 @@
 
 ## Installing CrankkOS
 
-Download the appropriate OS image for this platform, extract it and flash it on an SD card. Insert the SD card in the slot and boot the device. Feel free to run it off the SD card or transfer it to eMMC using the following command:
+ - Latest stable: https://crkk1.spaces.crankk.net/crankkos/panther-x2/latest_stable_info.json
+ - Latest beta: https://crkk1.spaces.crankk.net/crankkos/panther-x2/latest_beta_info.json
+
+Download the OS image for this platform, extract it and flash it on an SD card. Insert the SD card in the slot and boot the device. Feel free to run it off the SD card or transfer it to eMMC using the following command:
 
     toemmc /dev/mmcblk0
 
