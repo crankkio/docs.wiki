@@ -47,4 +47,7 @@
 
 ## Installing CrankkOS
 
-Download the appropriate OS image for this platform and then follow instructions from [[Flashing Rockchip Devices]]. You will need the [`rk356x_spl_loader_ddr1056_v1.10.111.bin`](files/rk356x_spl_loader_ddr1056_v1.10.111.bin) bootloader file.
+ - Latest stable: https://crkk1.spaces.crankk.net/crankkos/linxdot-ld1001/latest_stable_info.json
+ - Latest beta: https://crkk1.spaces.crankk.net/crankkos/linxdot-ld1001/latest_beta_info.json
+
+Follow instructions from [[Flashing Rockchip Devices]]. You will need the [`rk356x_spl_loader_ddr1056_v1.10.111.bin`](files/rk356x_spl_loader_ddr1056_v1.10.111.bin) bootloader file.
