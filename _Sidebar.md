@@ -8,9 +8,9 @@
  * [[Bobcat G285]]
  * [[Bobcat G290]]
  * [[Bobcat G295]]
+ * [[Browan MerryIoT V1]]
  * [[Linxdot LD1001]]
  * [[Panther X2]]
- * [[Browan MerryIoT V1]]
 
 #### Flashing
 
