@@ -53,6 +53,9 @@
 
 ## Installing CrankkOS
 
+ - Latest stable: https://crkk1.spaces.crankk.net/crankkos/bobcat-g295/latest_stable_info.json
+ - Latest beta: https://crkk1.spaces.crankk.net/crankkos/bobcat-g295/latest_beta_info.json
+
 This device will boot CrankkOS from an SD card only after appling a boot fix. See [[Boot Fixers]] for details, choosing the `bootfixer-bobcat-g29x-vXXXX.img.zip` files. Try the two available "a" and "b" variants, one of them should work for you. Feel free to run it off the SD card or transfer it to eMMC using the following command:
 
     toemmc /dev/mmcblk0
