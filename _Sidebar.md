@@ -10,6 +10,7 @@
  * [[Bobcat G295]]
  * [[Linxdot LD1001]]
  * [[Panther X2]]
+ * [[Browan MerryIoT V1]]
 
 #### Flashing
 
