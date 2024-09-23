@@ -17,6 +17,7 @@
  * [[Flashing Rockchip Devices]]
  * [[General Flashing Troubleshooting]]
  * [[Boot Fixers]]
+ * [[Bootloaders And GPT]]
 
 #### [[LED Colors]]
 
