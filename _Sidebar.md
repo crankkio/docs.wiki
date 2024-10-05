@@ -9,6 +9,7 @@
  * [[Bobcat G290]]
  * [[Bobcat G295]]
  * [[Browan MerryIoT V1]]
+ * [[Heltec M2808]]
  * [[Linxdot LD1000]]
  * [[Linxdot LD1001]]
  * [[Panther X2]]
