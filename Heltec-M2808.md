@@ -24,9 +24,14 @@
 | ECC_SLOT                  | 1                           |
 | LORA_RESET_GPIO           | 2                           |
 | LORA_SPI_DEV              | /dev/spidev32766.0          |
+| LORA_READY_LED_GPIO       | 86                          |
 | PAIR_BUTTON_IIO           | iio:device0/in_voltage0_raw |
 | PAIR_BUTTON_IIO_THRESHOLD | 500                         |
+| PAIR_LED_GPIO             | 81                          |
+| NET_LED_GPIO              | 80                          |
 | EMMC_DEV                  | /dev/mmcblk2                |
+| FAN_GPIO (unused)         | 84                          |
+| orange LED GPIO (unused)  | 85                          |
 
 ## Supported Features
 
