@@ -11,7 +11,7 @@
 | Wi-Fi              | yes             |
 | Bluetooth          | yes             |
 | LoRa Module        | SX1302          |
-| LEDs               | ?               |
+| LEDs               | yes (4/6)       |
 | Pair Button        | ADC             |
 
 ## Peripherals
