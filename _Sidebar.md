@@ -23,4 +23,8 @@
 
 #### [[LED Colors]]
 
+#### Various
+
+ * [[Root Access on ClodPi]]
+
 #### [[Glossary]]
